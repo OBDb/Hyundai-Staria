@@ -177,7 +177,7 @@
   ]},
 { "hdr": "7B3", "rax": "7BB", "dbg": true, "cmd": {"22": "0102"}, "freq": 1,
   "signals": [
-    {"id": "STARIA_HVAC_COOLANT_T",  "path": "Engine", "fmt": {"bix": 32, "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "nullmax": 87.5, "unit": "celsius" }, "name": "Coolant temperature"},
+    {"id": "STARIA_HVAC_COOLANT_T",  "path": "Engine", "fmt": {"bix": 32, "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "nullmax": 87.5, "unit": "celsius" }, "name": "Coolant temperature",  "suggestedMetric": "engineCoolantTemperature"},
     {"id": "STARIA_HVAC_INVERTER_T", "path": "Engine", "fmt": {"bix": 96, "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "nullmax": 87.5, "unit": "celsius" }, "name": "Inverter temperature"}
   ]},
 { "hdr": "7C6", "rax": "7CE", "cmd": {"22": "B002"}, "freq": 1, "dbgfilter": { "to": 2025, "from": 2027 },
@@ -193,11 +193,11 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "E001"}, "freq": 5, "dbgfilter": { "to": 2025, "from": 2027 },
   "signals": [
-    {"id": "STARIA_BATTERY_V",                "path": "Battery", "fmt": {"bix": 32,  "len": 8, "max": 17.37,             "mul": 17.37, "div": 255,             "nullmin": 0,                 "unit": "volts"   }, "name": "Battery voltage"},
+    {"id": "STARIA_BATTERY_V",                "path": "Battery", "fmt": {"bix": 32,  "len": 8, "max": 17.37,             "mul": 17.37, "div": 255,             "nullmin": 0,                 "unit": "volts"   }, "name": "Battery voltage",                "suggestedMetric": "starterBatteryVoltage"},
     {"id": "STARIA_BATTERY_V_AFTER_IGNITION", "path": "Battery", "fmt": {"bix": 40,  "len": 8, "max": 17.37,             "mul": 17.37, "div": 255,             "nullmin": 0,                 "unit": "volts"   }, "name": "Battery voltage after ignition"},
     {"id": "STARIA_BATTERY_SOC",              "path": "Battery", "fmt": {"bix": 48,  "len": 8, "max": 255,                                                                   "nullmax": 255, "unit": "percent" }, "name": "12V battery state of charge"},
     {"id": "STARIA_EIT",                      "path": "Engine",  "fmt": {"bix": 264, "len": 8, "max": 143,   "min": -48, "mul": 3,     "div": 4,   "add": -48,                               "unit": "celsius" }, "name": "Intake air temperature",         "suggestedMetric": "intakeAirTemperature"},
-    {"id": "STARIA_EOT",                      "path": "Engine",  "fmt": {"bix": 272, "len": 8, "max": 143,   "min": -48, "mul": 3,     "div": 4,   "add": -48,                               "unit": "celsius" }, "name": "Engine oil temperature"}
+    {"id": "STARIA_EOT",                      "path": "Engine",  "fmt": {"bix": 272, "len": 8, "max": 143,   "min": -48, "mul": 3,     "div": 4,   "add": -48,                               "unit": "celsius" }, "name": "Engine oil temperature",         "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "E002"}, "freq": 5, "dbgfilter": { "to": 2025, "from": 2027 },
   "signals": [
@@ -237,7 +237,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "E007"}, "freq": 30, "dbgfilter": { "to": 2025, "from": 2027 },
   "signals": [
-    {"id": "STARIA_FLI_INPUT",         "path": "Fuel",   "fmt": {"bix": 112, "len": 16, "blsb": true, "max": 6553,           "div": 10,    "unit": "liters" }, "name": "Fuel level input"},
+    {"id": "STARIA_FLI_INPUT",         "path": "Fuel",   "fmt": {"bix": 112, "len": 16, "blsb": true, "max": 6553,           "div": 10,    "unit": "liters" }, "name": "Fuel level input",             "suggestedMetric": "fuelTankLevel"},
     {"id": "STARIA_INJ_CORR_FACTOR_1", "path": "Engine", "fmt": {"bix": 208, "len": 16, "blsb": true, "max": 2,    "mul": 2, "div": 65535, "unit": "scalar" }, "name": "Injector correction factor 1"},
     {"id": "STARIA_INJ_CORR_FACTOR_2", "path": "Engine", "fmt": {"bix": 224, "len": 16, "blsb": true, "max": 2,    "mul": 2, "div": 65535, "unit": "scalar" }, "name": "Injector correction factor 2"},
     {"id": "STARIA_INJ_CORR_FACTOR_3", "path": "Engine", "fmt": {"bix": 240, "len": 16, "blsb": true, "max": 2,    "mul": 2, "div": 65535, "unit": "scalar" }, "name": "Injector correction factor 3"},
@@ -292,7 +292,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "E011"}, "freq": 5, "dbgfilter": { "to": 2025, "from": 2027 },
   "signals": [
-    {"id": "STARIA_CALC_OIL_T", "path": "Engine", "fmt": {"bix": 304, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Calculated oil temperature"}
+    {"id": "STARIA_CALC_OIL_T", "path": "Engine", "fmt": {"bix": 304, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Calculated oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "E0F1"}, "freq": 1, "dbgfilter": { "to": 2025, "from": 2027 },
   "signals": [
@@ -310,7 +310,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "ED02"}, "freq": 5,
   "signals": [
-    {"id": "STARIA_EOT_7E0",            "path": "Engine", "fmt": {"bix": 184, "len": 8, "max": 215, "min": -40,                              "add": -40, "unit": "celsius"     }, "name": "Engine oil temperature"},
+    {"id": "STARIA_EOT_7E0",            "path": "Engine", "fmt": {"bix": 184, "len": 8, "max": 215, "min": -40,                              "add": -40, "unit": "celsius"     }, "name": "Engine oil temperature",                "suggestedMetric": "engineOilTemperature"},
     {"id": "STARIA_ENG_OIL_LEVEL_LAST", "path": "Engine", "fmt": {"bix": 192, "len": 8, "max": 127,             "mul": 42969, "div": 100000, "add": 18,  "unit": "millimeters" }, "name": "Engine oil level - last average value"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "ED03"}, "freq": 30,
@@ -321,7 +321,7 @@
     {"id": "STARIA_DPF_CHG_ST",           "path": "Battery", "fmt": {"bix": 320, "len": 8,  "max": 255,                                               "unit": "scalar"     }, "name": "Diesel particulate filter charge state"},
     {"id": "STARIA_ODO_LAST_DPF_REGEN",   "path": "Trips",   "fmt": {"bix": 328, "len": 32, "max": 4294967,                "div": 1000,               "unit": "kilometers" }, "name": "Odometer at last DPF regen"},
     {"id": "STARIA_DIST_SINCE_DPF_REGEN", "path": "Trips",   "fmt": {"bix": 360, "len": 32, "max": 4294967,                "div": 1000,               "unit": "kilometers" }, "name": "Distance since last DPF regen"},
-    {"id": "STARIA_ODO",                  "path": "Trips",   "fmt": {"bix": 392, "len": 32, "max": 4294967,                "div": 1000,               "unit": "kilometers" }, "name": "Odometer"},
+    {"id": "STARIA_ODO",                  "path": "Trips",   "fmt": {"bix": 392, "len": 32, "max": 4294967,                "div": 1000,               "unit": "kilometers" }, "name": "Odometer",                                                               "suggestedMetric": "odometer"},
     {"id": "STARIA_DPF_REGEN_ST",         "path": "Engine",  "fmt": {"bix": 431, "len": 1,  "max": 1,                                                 "unit": "offon"      }, "name": "Diesel particulate filter regeneration state"},
     {"id": "STARIA_FUEL_CONS_SINCE_DPF",  "path": "Fuel",    "fmt": {"bix": 432, "len": 8,  "max": 319,     "mul": 12549,  "div": 10000,              "unit": "liters"     }, "name": "Fuel consumption since last DPF regeneration"}
   ]},
@@ -350,7 +350,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "01A0"}, "freq": 0.25, "dbgfilter": { "to": 2025, "from": 2027 },
   "signals": [
-    {"id": "STARIA_RPM_7E1",                   "path": "Movement",     "fmt": {"bix": 32,  "len": 16, "max": 16383.75,                          "div": 4,                                 "unit": "rpm"               }, "name": "Engine RPM"},
+    {"id": "STARIA_RPM_7E1",                   "path": "Movement",     "fmt": {"bix": 32,  "len": 16, "max": 16383.75,                          "div": 4,                                 "unit": "rpm"               }, "name": "Engine RPM",                               "suggestedMetric": "engineSpeed"},
     {"id": "STARIA_VSS_7E1",                   "path": "Movement",     "fmt": {"bix": 48,  "len": 8,  "max": 255,                                                                         "unit": "kilometersPerHour" }, "name": "Vehicle speed",                            "suggestedMetric": "speed"},
     {"id": "STARIA_REL_APP",                   "path": "Movement",     "fmt": {"bix": 64,  "len": 8,  "max": 100,                   "mul": 100, "div": 255,                               "unit": "percent"           }, "name": "Relative accelerator pedal position"},
     {"id": "STARIA_TURBINE_SPEED_7E1",         "path": "Movement",     "fmt": {"bix": 72,  "len": 16, "max": 16383.75,                          "div": 4,                                 "unit": "rpm"               }, "name": "Turbine speed"},
@@ -431,7 +431,7 @@
     {"id": "STARIA_HVBAT_CHARGING",   "path": "Battery", "fmt": {"bix": 72,  "len": 1,  "max": 1,                                                                                   "unit": "offon"         }, "name": "HV battery charging",              "suggestedMetric": "isCharging"},
     {"id": "STARIA_HVBAT_PLUG_RAPD",  "path": "Battery", "fmt": {"bix": 73,  "len": 1,  "max": 1,                                                                                   "unit": "offon"         }, "name": "Rapid charge port state",          "suggestedMetric": "pluggedIn"},
     {"id": "STARIA_HVBAT_PLUG_NORM",  "path": "Battery", "fmt": {"bix": 74,  "len": 1,  "max": 1,                                                                                   "unit": "offon"         }, "name": "Normal charge port state",         "suggestedMetric": "pluggedIn"},
-    {"id": "STARIA_HVBAT_CURR",       "path": "Battery", "fmt": {"bix": 80,  "len": 16, "max": 3276.7,     "min": -3276.8, "div": 10, "sign": true,                                 "unit": "amps"          }, "name": "HV battery current"},
+    {"id": "STARIA_HVBAT_CURR",       "path": "Battery", "fmt": {"bix": 80,  "len": 16, "max": 3276.7,     "min": -3276.8, "div": 10, "sign": true,                                 "unit": "amps"          }, "name": "HV battery current",               "suggestedMetric": "tractionBatteryCurrent"},
     {"id": "STARIA_HVBAT_VDC",        "path": "Battery", "fmt": {"bix": 96,  "len": 16, "max": 6553.5,                     "div": 10,                                               "unit": "volts"         }, "name": "HV battery DC voltage"},
     {"id": "STARIA_HVBAT_T_MAX",      "path": "Battery", "fmt": {"bix": 112, "len": 8,  "max": 127,        "min": -127,               "sign": true,                                 "unit": "celsius"       }, "name": "HV battery temperature, maximum"},
     {"id": "STARIA_HVBAT_T_MIN",      "path": "Battery", "fmt": {"bix": 120, "len": 8,  "max": 127,        "min": -127,               "sign": true,                                 "unit": "celsius"       }, "name": "HV battery temperature, minimum"},
