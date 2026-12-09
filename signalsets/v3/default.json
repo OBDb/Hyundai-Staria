@@ -217,7 +217,7 @@
     {"id": "STARIA_FUEL_CUT_7E0",       "path": "Fuel",           "fmt": {"bix": 64,  "len": 8, "max": 255,               "unit": "scalar"  }, "name": "Fuel cut"},
     {"id": "STARIA_WIDE_OPEN_THROTTLE", "path": "Engine",         "fmt": {"bix": 72,  "len": 8, "max": 255,               "unit": "scalar"  }, "name": "Wide open throttle"},
     {"id": "STARIA_KNOCK_DETECTED_7E0", "path": "Engine",         "fmt": {"bix": 168, "len": 8, "max": 255,               "unit": "scalar"  }, "name": "Knock detected"},
-    {"id": "STARIA_AUX_SOC",            "path": "Battery",        "fmt": {"bix": 320, "len": 8, "max": 100, "nullmin": 0, "unit": "percent" }, "name": "12 v battery state of charge"},
+    {"id": "STARIA_AUX_SOC",            "path": "Battery",        "fmt": {"bix": 320, "len": 8, "max": 100, "nullmin": 0, "unit": "percent" }, "name": "12 v battery state of charge", "suggestedMetric": "starterBatteryStateOfCharge"},
     {"id": "STARIA_AUX_SOH",            "path": "Battery",        "fmt": {"bix": 328, "len": 8, "max": 100, "nullmin": 0, "unit": "percent" }, "name": "12 v battery state of health"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "E005"}, "freq": 1, "dbgfilter": { "to": 2025, "from": 2027 },
